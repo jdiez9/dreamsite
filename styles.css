@@ -1,0 +1,53 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#wrapper {
+    margin: auto;
+    width: 65%;
+    background-color: #fffeeb;
+}
+
+header {
+    text-align: center;
+    color: white;
+    background-color: rgb(62, 128, 0);
+    padding: 20px;
+}
+
+footer {
+    text-align: center;
+    color: white;
+    background-color: rgb(62, 128, 0);
+    height: 20%;
+    padding: 3px;
+}
+
+main {
+    padding: 5%;
+    padding-bottom: 0;
+}
+
+aside {
+    padding: 5%;
+    padding-top: 2px;
+    padding-bottom: 2px;
+}
+
+#routine {
+    margin-right: 48%;
+}
+
+nav {
+    width: 40%;
+    padding: 10px;
+    margin-top: 5%;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    float: right;
+    background-color:#e8faea;
+}
+
+nav a:visited {
+    color: #800080; /* Purple text */
+}
